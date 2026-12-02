@@ -1,6 +1,6 @@
 # Quickstart: 일시 중지와 급한 일 끼워 넣기 확인 (spec 008)
 
-결과는 PASS / FAIL / SKIP / NOT_RUN으로만 적는다. 실행하지 않은 것은 PASS로 적지 않는다. 가짜 할 일만 쓴다. 규칙은 [data-model.md](data-model.md), 화면 글자는 확정 시안 `~/Dev/ai-platform/projects/moka/design/008-mockup.html`(확정 전)이다. 에이전트는 실제 앱 DB, Keychain, 실제 판단 API를 열지 않는다(R-835).
+결과는 PASS / FAIL / SKIP / NOT_RUN으로만 적는다. 실행하지 않은 것은 PASS로 적지 않는다. 가짜 할 일만 쓴다. 규칙은 [data-model.md](data-model.md), 화면 글자는 확정 시안 `~/Dev/ai-platform/projects/moka/design/008-mockup.html`(2026-12-02 확정)이다. 에이전트는 실제 앱 DB, Keychain, 실제 판단 API를 열지 않는다(R-835).
 
 ## 1. 핵심 로직 (자동, 리눅스 CI `core-test`)
 
